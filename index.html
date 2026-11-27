@@ -1,0 +1,656 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LD&amp;T Ventas — adornos, pinzas y plantas en Banes</title>
+<meta name="description" content="20 productos en stock: felpas, pinzas, ligas, plantas artificiales y micrófonos. Precios en CUP, entrega hoy en Banes de 5:00 a 6:30 pm. Pide por WhatsApp.">
+<meta name="theme-color" content="#F4EFE7">
+<meta property="og:site_name" content="LD&amp;T Ventas">
+<meta property="og:locale" content="es_CU">
+<meta property="og:type" content="website">
+<meta property="og:title" content="LD&amp;T Ventas — adornos, pinzas y plantas en Banes">
+<meta property="og:description" content="20 productos en stock. Precios en CUP y entrega hoy en Banes.">
+<meta property="og:image" content="https://tojiro-kuro.github.io/ldyt-ventas/img/og-tienda.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://tojiro-kuro.github.io/ldyt-ventas/img/og-tienda.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='42' fill='%23A9503A'/%3E%3Ccircle cx='50' cy='50' r='20' fill='%23F4EFE7'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#F4EFE7; --surface:#FFFDF9; --white:#fff;
+    --ink:#1B1A18; --muted:#6B6459; --line:#DED5C8;
+    --accent:#A9503A; --accent-dark:#8A3F2D;
+    --serif:"Iowan Old Style","Palatino Linotype","Book Antiqua",Georgia,serif;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%;height:auto}
+  a{color:inherit}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+  .wrap{width:min(1180px,calc(100% - 2.5rem));margin-inline:auto}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+  .skip{position:absolute;left:-9999px;top:0;z-index:100;background:var(--ink);color:var(--bg);padding:.75rem 1rem}
+  .skip:focus{left:0}
+
+  header{position:sticky;top:0;z-index:50;background:rgba(244,239,231,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(222,213,200,.7)}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+  .brand{display:flex;align-items:center;gap:.6rem;font-weight:700;letter-spacing:-.02em;text-decoration:none;flex:none}
+  .brand-dot{width:26px;height:26px;border-radius:50%;background:var(--accent);position:relative;flex:none}
+  .brand-dot::after{content:"";position:absolute;inset:8px;border-radius:50%;background:var(--bg)}
+  .nav-links{display:flex;align-items:center;gap:1.5rem;font-size:.92rem}
+  .nav-links a{text-decoration:none;color:var(--muted)}
+  .nav-links a:hover{color:var(--ink)}
+  .nav-cta{background:var(--ink);color:var(--bg);text-decoration:none;padding:.55rem 1rem;border-radius:999px;font-weight:600;font-size:.9rem;transition:transform .18s ease,background .18s ease;flex:none}
+  .nav-cta:hover{transform:translateY(-2px);background:#000}
+
+  .hero{padding:clamp(2.5rem,6vw,5rem) 0 clamp(3rem,6vw,4.5rem)}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
+  .eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:1.2rem}
+  .eyebrow::before{content:"";width:28px;height:1px;background:var(--accent)}
+  h1{font-family:var(--serif);font-size:clamp(2.6rem,5.6vw,4.9rem);line-height:.98;letter-spacing:-.045em;font-weight:600;text-wrap:balance}
+  h1 em{font-style:italic;color:var(--accent)}
+  .lede{max-width:36ch;margin-top:1.3rem;color:var(--muted);font-size:1.06rem}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.9rem}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.95rem 1.4rem;border-radius:999px;text-decoration:none;font-weight:650;font-size:.97rem;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+  .btn-primary{background:var(--ink);color:var(--bg);box-shadow:0 10px 24px rgba(27,26,24,.16)}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(27,26,24,.22)}
+  .btn-ghost{border:1px solid var(--line);background:rgba(255,253,249,.6)}
+  .btn-ghost:hover{transform:translateY(-2px);background:var(--surface)}
+  .micro{margin-top:1rem;font-size:.84rem;color:var(--muted)}
+
+  .mosaico{display:grid;grid-template-columns:1fr 1fr;gap:clamp(8px,1.2vw,12px)}
+  .mosaico figure{background:var(--white);border:1px solid rgba(222,213,200,.9);border-radius:16px;padding:8px;box-shadow:0 20px 40px -28px rgba(27,26,24,.5)}
+  .mosaico img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px;transition:transform .35s ease}
+  .mosaico figure:hover img{transform:scale(1.03)}
+
+  section{scroll-margin-top:5rem}
+  .kicker{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:700}
+  h2{font-family:var(--serif);font-size:clamp(1.9rem,3.8vw,3.1rem);line-height:1.03;letter-spacing:-.035em;font-weight:600;margin-top:.55rem;text-wrap:balance}
+
+  .oferta{padding:clamp(3.5rem,8vw,6rem) 0;background:var(--surface);border-block:1px solid var(--line)}
+  .oferta-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+  .oferta-img{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:12px;box-shadow:0 30px 60px -34px rgba(27,26,24,.45)}
+  .oferta-img img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px}
+  .price-row{display:flex;align-items:baseline;gap:.8rem;margin-top:1.2rem;flex-wrap:wrap}
+  .price{font-family:var(--serif);font-size:clamp(2.4rem,4.6vw,3.5rem);line-height:1;letter-spacing:-.04em}
+  .price small{font-family:var(--sans);font-size:.9rem;color:var(--muted);margin-left:.2rem}
+  .old{color:var(--muted);text-decoration:line-through;font-size:1rem}
+  .save{background:rgba(169,80,58,.1);color:var(--accent-dark);font-size:.8rem;font-weight:700;padding:.32rem .65rem;border-radius:999px}
+  .qty{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.4rem}
+  .qty button{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:.55rem .85rem;font-size:.86rem;font-weight:600;color:var(--muted);transition:transform .16s,border-color .16s,color .16s,background .16s}
+  .qty button:hover{transform:translateY(-1px);border-color:var(--ink);color:var(--ink)}
+  .qty button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+  .qty button small{display:block;font-weight:500;font-size:.72rem;opacity:.75}
+  .buy{display:flex;flex-wrap:wrap;align-items:center;gap:.9rem;margin-top:1.3rem}
+  .nota{font-size:.82rem;color:var(--muted)}
+
+  .catalogo{padding:clamp(3.5rem,8vw,6rem) 0}
+  .filtros{display:flex;gap:.5rem;margin-top:1.6rem;overflow-x:auto;padding-bottom:.35rem;scrollbar-width:none}
+  .filtros::-webkit-scrollbar{display:none}
+  .chip{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:.5rem .9rem;font-size:.86rem;font-weight:600;color:var(--muted);white-space:nowrap;transition:background .16s,color .16s,border-color .16s}
+  .chip:hover{border-color:var(--ink);color:var(--ink)}
+  .chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:clamp(1rem,2vw,1.6rem);margin-top:1.6rem}
+  .card{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:transform .2s ease,box-shadow .2s ease}
+  .card:hover{transform:translateY(-2px);box-shadow:0 18px 36px -26px rgba(27,26,24,.55)}
+  .card[hidden]{display:none}
+  .card-img{background:#fff;aspect-ratio:1;overflow:hidden}
+  .card-img img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+  .card:hover .card-img img{transform:scale(1.03)}
+  .card-body{padding:.9rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.15rem;flex:1}
+  .card-cat{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .card h3{font-size:1rem;line-height:1.3;letter-spacing:-.01em;margin-top:.15rem}
+  .card-price{font-family:var(--serif);font-size:1.45rem;letter-spacing:-.02em;margin-top:.35rem}
+  .card-price small{font-family:var(--sans);font-size:.72rem;color:var(--muted);margin-left:.2rem}
+  .card-stock{font-size:.76rem;margin-top:.1rem}
+  .card-stock.ok{color:#4E6B4A}
+  .card-stock.pocas{color:var(--accent-dark)}
+  .card-stock.ultima{color:var(--accent)}
+  .card-stock.agotado,.card-stock.consultar{color:var(--muted)}
+  .card-cta{align-self:flex-start;margin-top:.75rem;border:1px solid var(--ink);border-radius:999px;padding:.45rem .95rem;font-size:.84rem;font-weight:650;text-decoration:none;transition:background .16s,color .16s,transform .16s}
+  .card-cta:hover{background:var(--ink);color:var(--bg);transform:translateY(-1px)}
+  .vacio{margin-top:2rem;color:var(--muted);font-size:.95rem}
+
+  .porque{padding:clamp(3.5rem,8vw,6rem) 0;background:var(--surface);border-block:1px solid var(--line)}
+  .beneficios{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1.2rem,3vw,2.5rem);margin-top:2.2rem}
+  .beneficio{border-top:1px solid var(--line);padding-top:1.1rem}
+  .beneficio .num{font-family:var(--serif);font-size:1.5rem;color:var(--accent)}
+  .beneficio h3{font-size:1.05rem;margin-top:.5rem}
+  .beneficio p{color:var(--muted);font-size:.94rem;margin-top:.3rem}
+
+  .como{padding:clamp(3.5rem,8vw,6rem) 0}
+  .pasos{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1.2rem,3vw,2.5rem);margin-top:2.2rem;counter-reset:paso}
+  .paso{position:relative;padding-left:2.5rem}
+  .paso::before{counter-increment:paso;content:counter(paso);position:absolute;left:0;top:-.1rem;width:1.75rem;height:1.75rem;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--bg);font-size:.78rem;font-weight:700}
+  .paso h3{font-size:1.02rem}
+  .paso p{color:var(--muted);font-size:.93rem;margin-top:.3rem}
+
+  .faq{padding:clamp(3.5rem,8vw,6rem) 0;background:var(--surface);border-block:1px solid var(--line)}
+  .faq-list{margin-top:1.8rem;border-top:1px solid var(--line)}
+  details{border-bottom:1px solid var(--line);padding:1rem 0}
+  summary{cursor:pointer;font-weight:650;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font-family:var(--serif);font-size:1.35rem;color:var(--accent);transition:transform .2s}
+  details[open] summary::after{transform:rotate(45deg)}
+  details p{color:var(--muted);margin-top:.6rem;max-width:62ch;font-size:.95rem}
+
+  .close{padding:clamp(3.5rem,8vw,6rem) 0;background:var(--ink);color:var(--bg)}
+  .close h2{color:var(--bg)}
+  .close p{color:rgba(244,239,231,.72);max-width:46ch;margin-top:.9rem}
+  .close .btn-primary{background:var(--bg);color:var(--ink);margin-top:1.6rem}
+
+  footer{padding:2rem 0;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted)}
+  .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;align-items:center}
+  .foot a{color:var(--ink);text-decoration:none;font-weight:600}
+
+  .float{position:fixed;right:1rem;bottom:1rem;z-index:60;display:inline-flex;align-items:center;gap:.45rem;background:var(--accent);color:#fff;text-decoration:none;padding:.85rem 1.1rem;border-radius:999px;font-weight:700;font-size:.88rem;box-shadow:0 12px 30px rgba(169,80,58,.35);transition:transform .18s,background .18s,opacity .22s,visibility .22s}
+  .float:hover{transform:translateY(-2px);background:var(--accent-dark)}
+  .float.is-hidden{opacity:0;visibility:hidden;transform:translateY(14px)}
+
+  @media (max-width:900px){
+    .hero-grid,.oferta-grid{grid-template-columns:1fr}
+    .hero-grid{gap:1.4rem}
+    .mosaico{order:-1;max-width:min(82vw,300px);margin-inline:auto}
+    .oferta-img{order:-1}
+    .beneficios,.pasos{grid-template-columns:1fr}
+    .nav-links{display:none}
+  }
+  @media (max-width:620px){
+    .wrap{width:calc(100% - 1.6rem)}
+    .grid{grid-template-columns:repeat(2,1fr);gap:.8rem}
+    .card-body{padding:.7rem .75rem .9rem}
+    .card h3{font-size:.9rem}
+    .card-price{font-size:1.2rem}
+    .card-cat{font-size:.6rem}
+    .card-stock{font-size:.7rem}
+    .card-cta{font-size:.78rem;padding:.4rem .8rem;margin-top:.6rem}
+    .hero-actions{display:grid;grid-template-columns:1fr;gap:.55rem}
+    .hero-actions .btn{width:100%}
+    .float{right:.8rem;bottom:.8rem;padding:.72rem .95rem;font-size:.82rem}
+    .buy .btn-primary{width:100%}
+    h1{font-size:clamp(2.3rem,9.4vw,3.4rem)}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{transition:none!important;animation:none!important}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#catalogo">Saltar al catálogo</a>
+
+<header>
+  <nav class="wrap nav" aria-label="Principal">
+    <a class="brand" href="#inicio"><span class="brand-dot" aria-hidden="true"></span>LD&amp;T Ventas</a>
+    <div class="nav-links">
+      <a href="#oferta">Oferta</a>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#porque">Por qué</a>
+      <a href="#como">Cómo pedir</a>
+    </div>
+    <a class="nav-cta" href="https://wa.me/5351704020?text=Hola%2C%20quiero%20ver%20el%20cat%C3%A1logo%20de%20LD%26T%20Ventas." target="_blank" rel="noopener">Pedir</a>
+  </nav>
+</header>
+
+<main id="inicio">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Banes, Holguín · entrega hoy</p>
+        <h1>Adornos, pinzas y plantas.<br><em>Sin salir</em> de Banes.</h1>
+        <p class="lede">20 productos en stock, con precio en CUP y entrega el mismo día. Eliges, escribes al WhatsApp y te llega de 5:00 a 6:30 pm.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#catalogo">Ver el catálogo</a>
+          <a class="btn btn-ghost" href="https://wa.me/5351704020?text=Hola%2C%20quiero%20ver%20el%20cat%C3%A1logo%20de%20LD%26T%20Ventas." target="_blank" rel="noopener">Pedir por WhatsApp</a>
+        </div>
+        <p class="micro">Pago en CUP · efectivo o transferencia · entrega gratis en Banes</p>
+      </div>
+      <div class="mosaico">
+        <figure><img src="img/felpas-de-peluche.jpg" alt="Felpas de Peluche" width="800" height="800" loading="eager" decoding="async"></figure>
+        <figure><img src="img/pinzas-de-flores.jpg" alt="Pinzas de Flores" width="800" height="800" loading="eager" decoding="async"></figure>
+        <figure><img src="img/anturio-blanco-3-flores.jpg" alt="Anturio Blanco 3 Flores" width="800" height="800" loading="eager" decoding="async"></figure>
+        <figure><img src="img/microfonos-de-solapa-li-ki.jpg" alt="Micrófonos de Solapa LI-KI" width="800" height="800" loading="eager" decoding="async"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="oferta" id="oferta">
+    <div class="wrap oferta-grid">
+      <div class="oferta-img">
+        <img src="img/felpas-de-peluche.jpg" alt="Docena de felpas de peluche de colores surtidos sobre fondo blanco" width="800" height="800" fetchpriority="high">
+      </div>
+      <div>
+        <p class="kicker">La oferta de la semana</p>
+        <h2>Doce felpas.<br>Una de regalo.</h2>
+        <div class="price-row">
+          <p class="price" id="precio">5.500<small>CUP</small></p>
+          <span class="old" id="antes">6.500 CUP</span>
+          <span class="save" id="ahorro">Ahorras 1.000 CUP</span>
+        </div>
+        <p class="nota" style="margin-top:.7rem">Peluche suave que no aprieta, no resbala y no deja marca. Doce colores distintos.</p>
+        <div class="qty" role="group" aria-label="Cantidad de felpas">
+          <button type="button" data-qty="1" aria-pressed="false">1 felpa<small>500 CUP</small></button>
+          <button type="button" data-qty="3" aria-pressed="false">3 felpas<small>1.300 CUP</small></button>
+          <button type="button" data-qty="6" aria-pressed="false">6 felpas<small>2.700 CUP</small></button>
+          <button type="button" data-qty="13" aria-pressed="true">12 + 1<small>5.500 CUP</small></button>
+        </div>
+        <div class="buy">
+          <a class="btn btn-primary" id="cta" href="https://wa.me/5351704020?text=Hola%2C%20quiero%20el%20pack%20de%2013%20felpas%20de%20peluche." target="_blank" rel="noopener">Pedir el pack de 13</a>
+          <span class="nota" id="nota">423 CUP por felpa · entrega gratis</span>
+        </div>
+        <p class="nota" style="margin-top:.8rem">El pack de 13 se prepara por encargo; las demás cantidades salen de stock.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="catalogo" id="catalogo">
+    <div class="wrap">
+      <p class="kicker">Catálogo</p>
+      <h2>20 productos.<br>Todo lo que hay, con precio.</h2>
+      <div class="filtros" role="group" aria-label="Filtrar por categoría">
+        <button class="chip" data-filtro="todo" aria-pressed="true">Todo (20)</button>
+        <button class="chip" data-filtro="adornos" aria-pressed="false">Adornos (6)</button>
+        <button class="chip" data-filtro="pinzas" aria-pressed="false">Pinzas (5)</button>
+        <button class="chip" data-filtro="plantas" aria-pressed="false">Plantas (8)</button>
+        <button class="chip" data-filtro="tecnologia" aria-pressed="false">Tecnología (1)</button>
+      </div>
+      <div class="grid" id="grid">
+      <article class="card" data-cat="adornos">
+        <div class="card-img">
+          <img src="img/felpas-de-peluche.jpg" alt="Felpas de Peluche" loading="lazy" decoding="async" width="800" height="800">
+        </div>
+        <div class="card-body">
+          <p class="card-cat">Adornos</p>
+          <h3>Felpas de Peluche</h3>
+          <p class="card-price">500<small>CUP</small></p>
+          <p class="card-stock ok">En stock (10)</p>
+          <a class="card-cta" href="https://wa.me/5351704020?text=Hola%2C%20quiero%20Felpas%20de%20Peluche%20%E2%80%94%20500%20CUP.%20%C2%BFEst%C3%A1%20disponible%3F" target="_blank" rel="noopener">Pedir</a>
+        </div>
+      </article>
+      <article class="card" data-cat="pinzas">
+        <div class="card-img">
+          <img src="img/pinzas-de-flores.jpg" alt="Pinzas de Flores" loading="lazy" decoding="async" width="800" height="800">
+        </div>
+        <div class="card-body">
+          <p class="card-cat">Pinzas</p>
+          <h3>Pinzas de Flores</h3>
+          <p class="card-price">650<small>CUP</small></p>
+          <p class="card-stock ok">En stock (6)</p>
+          <a class="card-cta" href="https://wa.me/5351704020?text=Hola%2C%20quiero%20Pinzas%20de%20Flores%20%E2%80%94%20650%20CUP.%20%C2%BFEst%C3%A1%20disponible%3F" target="_blank" rel="noopener">Pedir</a>
+        </div>
+      </article>
+      <article class="card" data-cat="adornos">
+        <div class="card-img">
+          <img src="img/felpas-coronillas.jpg" alt="Felpas Coronillas" loading="lazy" decoding="async" width="800" height="800">
+        </div>
+        <div class="card-body">
+          <p class="card-cat">Adornos</p>
+          <h3>Felpas Coronillas</h3>
+          <p class="card-price">25<small>CUP</small></p>
+          <p class="card-stock ok">En stock (40)</p>
+          <a class="card-cta" href="https://wa.me/5351704020?text=Hola%2C%20quiero%20Felpas%20Coronillas%20%E2%80%94%2025%20CUP.%20%C2%BFEst%C3%A1%20disponible%3F" target="_blank" rel="noopener">Pedir</a>
+        </div>
+      </article>
+      <article class="card" data-cat="adornos">
+        <div class="card-img">
+          <img src="img/liguitas-de-tela.jpg" alt="Liguitas de Tela" loading="lazy" decoding="async" width="800" height="800">
+        </div>
+        <div class="card-body">
+          <p class="card-cat">Adornos</p>
+          <h3>Liguitas de Tela</h3>
+          <p class="card-price">50<small>CUP</small></p>
+          <p class="card-stock ok">En stock (50)</p>
+          <a class="card-cta" href="https://wa.me/5351704020?text=Hola%2C%20quiero%20Liguitas%20de%20Tela%20%E2%80%94%2050%20CUP.%20%C2%BFEst%C3%A1%20disponible%3F" target="_blank" rel="noopener">Pedir</a>
+        </div>
+      </article>
+      <article class="card" data-cat="adornos">
+        <div class="card-img">
+          <img src="img/mini-pinzas-de-colores.jpg" alt="Mini Pinzas de Colores" loading="lazy" decoding="async" width="800" height="800">
+        </div>
+        <div class="card-body">
+          <p class="card-cat">Adornos</p>
+          <h3>Mini Pinzas de Colores</h3>
+          <p class="card-price">80<small>CUP</small></p>
+          <p class="card-stock consultar">Consultar</p>
+          <a class="card-cta" href="https://wa.me/5351704020?text=Hola%2C%20quiero%20Mini%20Pinzas%20de%20Colores%20%E2%80%94%2080%20CUP.%20%C2%BFEst%C3%A1%20disponible%3F" target="_blank" rel="noopener">Consultar</a>
+        </div>
+      </article>
+      <article class="card" data-cat="adornos">
+        <div class="card-img">
+          <img src="img/ligas-con-lazos-estampados.jpg" alt="Ligas con Lazos Estampados" loading="lazy" decoding="async" width="800" height="800">
+        </div>
+        <div class="card-body">
+          <p class="card-cat">Adornos</p>
+          <h3>Ligas con Lazos Estampados</h3>
+          <p class="card-price">100<small>CUP</small></p>
+          <p class="card-stock ok">En stock (10)</p>
+          <a class="card-cta" href="https://wa.me/5351704020?text=Hola%2C%20quiero%20Ligas%20con%20Lazos%20Estampados%20%E2%80%94%20100%20CUP.%20%C2%BFEst%C3%A1%20disponible%3F" target="_blank" rel="noopener">Pedir</a>
+        </div>
+      </article>
+      <article class="card" data-cat="adornos">
+        <div class="card-img">
+          <img src="img/paquete-de-100-ligas-multicolor.jpg" alt="Paquete de 100 Ligas Multicolor" loading="lazy" decoding="async" width="800" height="800">
+        </div>
+        <div class="card-body">
+          <p class="card-cat">Adornos</p>
+          <h3>Paquete de 100 Ligas Multicolor</h3>
+          <p class="card-price">500<small>CUP</small></p>
+          <p class="card-stock ultima">Última unidad</p>
+          <a class="card-cta" href="https://wa.me/5351704020?text=Hola%2C%20quiero%20Paquete%20de%20100%20Ligas%20Multicolor%20%E2%80%94%20500%20CUP.%20%C2%BFEst%C3%A1%20disponible%3F" target="_blank" rel="noopener">Pedir</a>
+        </div>
+      </article>
+      <article class="card" data-cat="pinzas">
+        <div class="card-img">
+          <img src="img/paquete-de-6-ganchos-de-pelo.jpg" alt="Paquete de 6 Ganchos de Pelo" loading="lazy" decoding="async" width="800" height="800">
+        </div>
+        <div class="card-body">
+          <p class="card-cat">Pinzas</p>
+          <h3>Paquete de 6 Ganchos de Pelo</h3>
+          <p class="card-price">300<small>CUP</small></p>
+          <p class="card-stock ultima">Última unidad</p>
+          <a class="card-cta" href="https://wa.me/5351704020?text=Hola%2C%20quiero%20Paquete%20de%206%20Ganchos%20de%20Pelo%20%E2%80%94%20300%20CUP.%20%C2%BFEst%C3%A1%20disponible%3F" target="_blank" rel="noopener">Pedir</a>
+        </div>
+      </article>
+      <article class="card" data-cat="pinzas">
+        <div class="card-img">
+          <img src="img/pinzas-gusanito-mate.jpg" alt="Pinzas Gusanito Mate" loading="lazy" decoding="async" width="800" height="800">
+        </div>
+        <div class="card-body">
+          <p class="card-cat">Pinzas</p>
+          <h3>Pinzas Gusanito Mate</h3>
+          <p class="card-price">600<small>CUP</small></p>
+          <p class="card-stock pocas">Quedan 2</p>
+          <a class="card-cta" href="https://wa.me/5351704020?text=Hola%2C%20quiero%20Pinzas%20Gusanito%20Mate%20%E2%80%94%20600%20CUP.%20%C2%BFEst%C3%A1%20disponible%3F" target="_blank" rel="noopener">Pedir</a>
+        </div>
+      </article>
+      <article class="card" data-cat="pinzas">
+        <div class="card-img">
+          <img src="img/pinzas-de-brillitos.jpg" alt="Pinzas de Brillitos" loading="lazy" decoding="async" width="800" height="800">
+        </div>
+        <div class="card-body">
+          <p class="card-cat">Pinzas</p>
+          <h3>Pinzas de Brillitos</h3>
+          <p class="card-price">600<small>CUP</small></p>
+          <p class="card-stock pocas">Quedan 4</p>
+          <a class="card-cta" href="https://wa.me/5351704020?text=Hola%2C%20quiero%20Pinzas%20de%20Brillitos%20%E2%80%94%20600%20CUP.%20%C2%BFEst%C3%A1%20disponible%3F" target="_blank" rel="noopener">Pedir</a>
+        </div>
+      </article>
+      <article class="card" data-cat="pinzas">
+        <div class="card-img">
+          <img src="img/pinza-cuadrada-grande-mate.jpg" alt="Pinza Cuadrada Grande Mate" loading="lazy" decoding="async" width="800" height="800">
+        </div>
+        <div class="card-body">
+          <p class="card-cat">Pinzas</p>
+          <h3>Pinza Cuadrada Grande Mate</h3>
+          <p class="card-price">1.200<small>CUP</small></p>
+          <p class="card-stock ultima">Última unidad</p>
+          <a class="card-cta" href="https://wa.me/5351704020?text=Hola%2C%20quiero%20Pinza%20Cuadrada%20Grande%20Mate%20%E2%80%94%201200%20CUP.%20%C2%BFEst%C3%A1%20disponible%3F" target="_blank" rel="noopener">Pedir</a>
+        </div>
+      </article>
+      <article class="card" data-cat="plantas">
+        <div class="card-img">
+          <img src="img/enredadera-decorativa.jpg" alt="Enredadera Decorativa" loading="lazy" decoding="async" width="800" height="800">
+        </div>
+        <div class="card-body">
+          <p class="card-cat">Plantas</p>
+          <h3>Enredadera Decorativa</h3>
+          <p class="card-price">1.800<small>CUP</small></p>
+          <p class="card-stock ultima">Última unidad</p>
+          <a class="card-cta" href="https://wa.me/5351704020?text=Hola%2C%20quiero%20Enredadera%20Decorativa%20%E2%80%94%201800%20CUP.%20%C2%BFEst%C3%A1%20disponible%3F" target="_blank" rel="noopener">Pedir</a>
+        </div>
+      </article>
+      <article class="card" data-cat="plantas">
+        <div class="card-img">
+          <img src="img/macrame-blanco-y-rojo.jpg" alt="Macramé Blanco y Rojo" loading="lazy" decoding="async" width="800" height="800">
+        </div>
+        <div class="card-body">
+          <p class="card-cat">Plantas</p>
+          <h3>Macramé Blanco y Rojo</h3>
+          <p class="card-price">2.500<small>CUP</small></p>
+          <p class="card-stock pocas">Quedan 2</p>
+          <a class="card-cta" href="https://wa.me/5351704020?text=Hola%2C%20quiero%20Macram%C3%A9%20Blanco%20y%20Rojo%20%E2%80%94%202500%20CUP.%20%C2%BFEst%C3%A1%20disponible%3F" target="_blank" rel="noopener">Pedir</a>
+        </div>
+      </article>
+      <article class="card" data-cat="plantas">
+        <div class="card-img">
+          <img src="img/bonsai-artificial-naranjo.jpg" alt="Bonsái Artificial Naranjo" loading="lazy" decoding="async" width="800" height="800">
+        </div>
+        <div class="card-body">
+          <p class="card-cat">Plantas</p>
+          <h3>Bonsái Artificial Naranjo</h3>
+          <p class="card-price">4.200<small>CUP</small></p>
+          <p class="card-stock ultima">Última unidad</p>
+          <a class="card-cta" href="https://wa.me/5351704020?text=Hola%2C%20quiero%20Bons%C3%A1i%20Artificial%20Naranjo%20%E2%80%94%204200%20CUP.%20%C2%BFEst%C3%A1%20disponible%3F" target="_blank" rel="noopener">Pedir</a>
+        </div>
+      </article>
+      <article class="card" data-cat="plantas">
+        <div class="card-img">
+          <img src="img/anturio-blanco-2-flores.jpg" alt="Anturio Blanco 2 Flores" loading="lazy" decoding="async" width="800" height="800">
+        </div>
+        <div class="card-body">
+          <p class="card-cat">Plantas</p>
+          <h3>Anturio Blanco 2 Flores</h3>
+          <p class="card-price">5.500<small>CUP</small></p>
+          <p class="card-stock pocas">Quedan 2</p>
+          <a class="card-cta" href="https://wa.me/5351704020?text=Hola%2C%20quiero%20Anturio%20Blanco%202%20Flores%20%E2%80%94%205500%20CUP.%20%C2%BFEst%C3%A1%20disponible%3F" target="_blank" rel="noopener">Pedir</a>
+        </div>
+      </article>
+      <article class="card" data-cat="plantas">
+        <div class="card-img">
+          <img src="img/croton-variegado.jpg" alt="Crotón Variegado" loading="lazy" decoding="async" width="800" height="800">
+        </div>
+        <div class="card-body">
+          <p class="card-cat">Plantas</p>
+          <h3>Crotón Variegado</h3>
+          <p class="card-price">5.500<small>CUP</small></p>
+          <p class="card-stock ultima">Última unidad</p>
+          <a class="card-cta" href="https://wa.me/5351704020?text=Hola%2C%20quiero%20Crot%C3%B3n%20Variegado%20%E2%80%94%205500%20CUP.%20%C2%BFEst%C3%A1%20disponible%3F" target="_blank" rel="noopener">Pedir</a>
+        </div>
+      </article>
+      <article class="card" data-cat="plantas">
+        <div class="card-img">
+          <img src="img/helechos-en-maceta-de-madera.jpg" alt="Helechos en Maceta de Madera" loading="lazy" decoding="async" width="800" height="800">
+        </div>
+        <div class="card-body">
+          <p class="card-cat">Plantas</p>
+          <h3>Helechos en Maceta de Madera</h3>
+          <p class="card-price">5.500<small>CUP</small></p>
+          <p class="card-stock ultima">Última unidad</p>
+          <a class="card-cta" href="https://wa.me/5351704020?text=Hola%2C%20quiero%20Helechos%20en%20Maceta%20de%20Madera%20%E2%80%94%205500%20CUP.%20%C2%BFEst%C3%A1%20disponible%3F" target="_blank" rel="noopener">Pedir</a>
+        </div>
+      </article>
+      <article class="card" data-cat="plantas">
+        <div class="card-img">
+          <img src="img/palmera-areca.jpg" alt="Palmera Areca" loading="lazy" decoding="async" width="800" height="800">
+        </div>
+        <div class="card-body">
+          <p class="card-cat">Plantas</p>
+          <h3>Palmera Areca</h3>
+          <p class="card-price">5.500<small>CUP</small></p>
+          <p class="card-stock ultima">Última unidad</p>
+          <a class="card-cta" href="https://wa.me/5351704020?text=Hola%2C%20quiero%20Palmera%20Areca%20%E2%80%94%205500%20CUP.%20%C2%BFEst%C3%A1%20disponible%3F" target="_blank" rel="noopener">Pedir</a>
+        </div>
+      </article>
+      <article class="card" data-cat="plantas">
+        <div class="card-img">
+          <img src="img/anturio-blanco-3-flores.jpg" alt="Anturio Blanco 3 Flores" loading="lazy" decoding="async" width="800" height="800">
+        </div>
+        <div class="card-body">
+          <p class="card-cat">Plantas</p>
+          <h3>Anturio Blanco 3 Flores</h3>
+          <p class="card-price">6.000<small>CUP</small></p>
+          <p class="card-stock ultima">Última unidad</p>
+          <a class="card-cta" href="https://wa.me/5351704020?text=Hola%2C%20quiero%20Anturio%20Blanco%203%20Flores%20%E2%80%94%206000%20CUP.%20%C2%BFEst%C3%A1%20disponible%3F" target="_blank" rel="noopener">Pedir</a>
+        </div>
+      </article>
+      <article class="card" data-cat="tecnologia">
+        <div class="card-img">
+          <img src="img/microfonos-de-solapa-li-ki.jpg" alt="Micrófonos de Solapa LI-KI" loading="lazy" decoding="async" width="800" height="800">
+        </div>
+        <div class="card-body">
+          <p class="card-cat">Tecnología</p>
+          <h3>Micrófonos de Solapa LI-KI</h3>
+          <p class="card-price">6.500<small>CUP</small></p>
+          <p class="card-stock ultima">Última unidad</p>
+          <a class="card-cta" href="https://wa.me/5351704020?text=Hola%2C%20quiero%20Micr%C3%B3fonos%20de%20Solapa%20LI-KI%20%E2%80%94%206500%20CUP.%20%C2%BFEst%C3%A1%20disponible%3F" target="_blank" rel="noopener">Pedir</a>
+        </div>
+      </article>
+      </div>
+      <p class="vacio" id="vacio" hidden>No hay productos en esta categoría.</p>
+    </div>
+  </section>
+
+  <section class="porque" id="porque">
+    <div class="wrap">
+      <p class="kicker">Por qué comprar aquí</p>
+      <h2>Sin esperas, sin sorpresas.</h2>
+      <div class="beneficios">
+        <article class="beneficio">
+          <p class="num">01</p>
+          <h3>Lo ves antes de pagar</h3>
+          <p>Cada producto tiene su foto real y su precio. El stock que dice la página es el que hay.</p>
+        </article>
+        <article class="beneficio">
+          <p class="num">02</p>
+          <h3>Te llega hoy</h3>
+          <p>Entrega en Banes de 5:00 a 6:30 pm, sin costo extra. Si estás fuera, se coordina por WhatsApp.</p>
+        </article>
+        <article class="beneficio">
+          <p class="num">03</p>
+          <h3>Pagas en CUP</h3>
+          <p>Efectivo o transferencia. Sin tarjeta, sin dólares, sin comisiones raras.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="como" id="como">
+    <div class="wrap">
+      <p class="kicker">Cómo pedir</p>
+      <h2>Tres pasos. Hoy mismo.</h2>
+      <div class="pasos">
+        <article class="paso">
+          <h3>Elige en el catálogo</h3>
+          <p>Toca "Pedir" en el producto. El mensaje ya va escrito con el nombre y el precio.</p>
+        </article>
+        <article class="paso">
+          <h3>Confirma por WhatsApp</h3>
+          <p>Me dices la dirección y te confirmo si hay entrega para hoy.</p>
+        </article>
+        <article class="paso">
+          <h3>Paga y recibe</h3>
+          <p>En CUP, al recibir. De 5:00 a 6:30 pm en Banes.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="dudas">
+    <div class="wrap">
+      <p class="kicker">Dudas</p>
+      <h2>Lo que preguntan siempre.</h2>
+      <div class="faq-list">
+        <details>
+          <summary>¿Cómo pago?</summary>
+          <p>En CUP, en efectivo o por transferencia. Te paso los datos por WhatsApp cuando confirmes el pedido.</p>
+        </details>
+        <details>
+          <summary>¿Cuánto tarda la entrega?</summary>
+          <p>El mismo día, de 5:00 a 6:30 pm, en Banes. Si estás fuera del municipio, pregúntame por WhatsApp y lo coordinamos.</p>
+        </details>
+        <details>
+          <summary>¿El stock de la página es real?</summary>
+          <p>Sí. Se actualiza desde el inventario. Si un producto dice "Última unidad", queda una; si dice "Agotado", no hay.</p>
+        </details>
+        <details>
+          <summary>¿Puedo cambiar o devolver?</summary>
+          <p>Si el producto llega en mal estado, me lo dices el mismo día y se resuelve: cambio o devolución del dinero.</p>
+        </details>
+        <details>
+          <summary>¿Hacen entregas fuera de Banes?</summary>
+          <p>Se puede coordinar. Escríbeme con la dirección y te digo cómo queda el transporte.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="close">
+    <div class="wrap">
+      <h2>Elige. Escribe. Recibe hoy.</h2>
+      <p>20 productos en stock, precios en CUP y entrega en Banes de 5:00 a 6:30 pm.</p>
+      <a class="btn btn-primary" href="https://wa.me/5351704020?text=Hola%2C%20quiero%20ver%20el%20cat%C3%A1logo%20de%20LD%26T%20Ventas." target="_blank" rel="noopener">Pedir por WhatsApp</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>LD&amp;T Ventas · Banes, Holguín</span>
+    <span>Entrega 5:00–6:30 pm · Pago en CUP</span>
+    <a href="https://wa.me/5351704020" target="_blank" rel="noopener">WhatsApp 51704020</a>
+  </div>
+</footer>
+
+<a class="float" href="https://wa.me/5351704020?text=Hola%2C%20quiero%20ver%20el%20cat%C3%A1logo%20de%20LD%26T%20Ventas." target="_blank" rel="noopener" aria-label="Pedir por WhatsApp">Pedir por WhatsApp</a>
+
+<script>
+  // Filtro por categoría
+  const chips = document.querySelectorAll("[data-filtro]");
+  const cards = document.querySelectorAll(".card");
+  const vacio = document.getElementById("vacio");
+
+  chips.forEach(chip => chip.addEventListener("click", () => {
+    const f = chip.dataset.filtro;
+    chips.forEach(c => c.setAttribute("aria-pressed", String(c === chip)));
+    let visibles = 0;
+    cards.forEach(card => {
+      const mostrar = f === "todo" || card.dataset.cat === f;
+      card.hidden = !mostrar;
+      if (mostrar) visibles++;
+    });
+    vacio.hidden = visibles > 0;
+  }));
+
+  // Selector de la oferta de felpas
+  const opciones = {
+    1:  {nombre:"1 felpa",              precio:500,   antes:500,   ahorro:0,    unitario:500},
+    3:  {nombre:"3 felpas",             precio:1300,  antes:1500,  ahorro:200,  unitario:433},
+    6:  {nombre:"6 felpas",             precio:2700,  antes:3000,  ahorro:300,  unitario:450},
+    13: {nombre:"pack de 13 (12 + 1)",  precio:5500,  antes:6500,  ahorro:1000, unitario:423}
+  };
+  const fmt = n => new Intl.NumberFormat("es-CU").format(n);
+  const precioEl = document.getElementById("precio");
+  const antesEl  = document.getElementById("antes");
+  const ahorroEl = document.getElementById("ahorro");
+  const notaEl   = document.getElementById("nota");
+  const ctaEl    = document.getElementById("cta");
+  const botones  = document.querySelectorAll("[data-qty]");
+
+  function elegir(qty){
+    const o = opciones[qty];
+    precioEl.innerHTML = fmt(o.precio) + "<small>CUP</small>";
+    antesEl.textContent = fmt(o.antes) + " CUP";
+    ahorroEl.textContent = o.ahorro ? "Ahorras " + fmt(o.ahorro) + " CUP" : "Precio suelto";
+    notaEl.textContent = fmt(o.unitario) + " CUP por felpa" + (qty === 13 ? " · entrega gratis" : "");
+    ctaEl.textContent = "Pedir " + o.nombre;
+    const msg = "Hola, quiero " + o.nombre + " de felpas de peluche. Precio: " + fmt(o.precio) + " CUP.";
+    ctaEl.href = "https://wa.me/5351704020?text=" + encodeURIComponent(msg);
+    botones.forEach(b => b.setAttribute("aria-pressed", String(Number(b.dataset.qty) === qty)));
+  }
+  botones.forEach(b => b.addEventListener("click", () => elegir(Number(b.dataset.qty))));
+
+  // El botón flotante aparece cuando el hero ya salió de pantalla
+  const flotante = document.querySelector(".float");
+  const hero = document.querySelector(".hero");
+  if (flotante && hero && "IntersectionObserver" in window){
+    new IntersectionObserver(([e]) => {
+      flotante.classList.toggle("is-hidden", e.isIntersecting);
+    }, {threshold:.15}).observe(hero);
+  }
+</script>
+</body>
+</html>
